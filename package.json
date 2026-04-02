@@ -1,0 +1,16 @@
+{
+    "name": "crms-monorepo",
+    "version": "1.0.0",
+    "private": true,
+    "scripts": {
+        "start": "cd server && npm start",
+        "dev": "cd server && npm run dev",
+        "server": "cd server && npm start",
+        "install-all": "npm install && cd server && npm install",
+        "build": "node scripts/build.js",
+        "seed": "cd server && npm run seed"
+    },
+    "engines": {
+        "node": ">=18.0.0"
+    }
+}
