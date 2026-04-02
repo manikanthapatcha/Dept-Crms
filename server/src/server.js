@@ -12,7 +12,6 @@ const helmet = require('helmet');
 const morgan = require('morgan');
 const rateLimit = require('express-rate-limit');
 
-const connectDB = require('./config/db');
 const routes = require('./routes');
 const { errorHandler } = require('./middleware');
 
@@ -22,7 +21,7 @@ const app = express();
 // ======================
 // Database
 // ======================
-connectDB();
+// database disabled
 
 // ======================
 // Security Middleware
